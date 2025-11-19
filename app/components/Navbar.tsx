@@ -38,12 +38,6 @@ export const Navbar = () => {
 
         <div className="flex items-center gap-4">
           <Link
-            href="/login"
-            className="text-sm font-medium text-neutral-400 hover:text-white transition-colors hidden sm:block"
-          >
-            Iniciar Sesión
-          </Link>
-          <Link
             href="#contact"
             className="bg-white text-black px-4 py-2 text-sm font-bold rounded-none hover:bg-primary hover:text-black transition-colors"
           >
