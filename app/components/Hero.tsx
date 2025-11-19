@@ -31,7 +31,7 @@ export const Hero = () => {
           </h1>
           
           <p className="text-xl text-neutral-400 max-w-2xl mb-10 leading-relaxed">
-            <strong className="text-white">Vintek</strong> desarrolla soluciones de <span className="text-[#D0F224]">IA de vanguardia</span>, <span className="text-[#2E5CFF]">ciberseguridad robusta</span> y software a medida. Innovación desde Barranquilla para el mundo.
+            <strong className="text-white">Vintek</strong> desarrolla soluciones de <span className="text-[#D0F224]">IA de vanguardia</span>, <span className="text-[#2E5CFF]">ciberseguridad robusta</span> y software a medida.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4">
