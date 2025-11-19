@@ -29,8 +29,8 @@ export default function Icon() {
           fill="none"
           xmlns="http://www.w3.org/2000/svg"
         >
-          <path d="M 15 15 L 50 100 L 40 15 Z" fill="#D0F224" />
-          <path d="M 85 15 L 50 100 L 60 15 Z" fill="#ffffff" />
+           <path d="M 10 10 L 30 10 L 50 75 L 30 75 Z" fill="#D0F224" />
+           <path d="M 40 10 L 60 10 L 53 35 L 75 10 L 95 10 L 50 100 L 40 10 Z" fill="#ffffff" />
         </svg>
       </div>
     ),
