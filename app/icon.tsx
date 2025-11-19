@@ -14,18 +14,24 @@ export default function Icon() {
     (
       <div
         style={{
-          fontSize: 24,
-          background: "black",
+          background: "transparent",
           width: "100%",
           height: "100%",
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
-          color: "white",
-          borderRadius: "50%",
         }}
       >
-        V
+        <svg
+          width="32"
+          height="32"
+          viewBox="0 0 100 100"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path d="M 15 15 L 50 100 L 40 15 Z" fill="#D0F224" />
+          <path d="M 85 15 L 50 100 L 60 15 Z" fill="#ffffff" />
+        </svg>
       </div>
     ),
     {
@@ -33,4 +39,3 @@ export default function Icon() {
     }
   );
 }
-

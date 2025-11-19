@@ -9,21 +9,23 @@ export const Logo = ({ className }: { className?: string }) => {
       fill="currentColor"
       xmlns="http://www.w3.org/2000/svg"
       className={className}
-      initial={{ opacity: 0, scale: 0.8 }}
-      animate={{ opacity: 1, scale: 1 }}
+      initial={{ opacity: 0 }}
+      animate={{ opacity: 1 }}
       transition={{ duration: 0.5 }}
     >
-      {/* Abstract V Shape */}
+      {/* Left Blade - Thick, Primary Color */}
       <path
-        d="M20 20 C 20 20, 40 80, 50 80 C 60 80, 80 20, 80 20 C 80 20, 65 20, 65 20 C 65 20, 55 60, 50 60 C 45 60, 35 20, 35 20 Z"
+        d="M 15 15 L 50 100 L 40 15 Z"
+        className="text-primary"
         fill="currentColor"
       />
+      
+      {/* Right Blade - Sharp, White */}
       <path
-        d="M50 90 C 30 90, 10 30, 10 10 L 25 10 C 25 10, 40 50, 50 50 C 60 50, 75 10, 75 10 L 90 10 C 90 10, 70 90, 50 90 Z"
+        d="M 85 15 L 50 100 L 60 15 Z"
+        className="text-white group-hover:text-primary transition-colors"
         fill="currentColor"
-        opacity="0.5"
       />
     </motion.svg>
   );
 };
-
