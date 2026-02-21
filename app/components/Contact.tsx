@@ -28,11 +28,11 @@ export const Contact = () => {
               </div>
               <div className="flex items-center gap-3">
                 <div className="w-2 h-2 bg-secondary rounded-full" />
-                <p>contacto@vintek.com</p>
+                <a href="mailto:team@vintek.io" className="hover:text-secondary transition-colors">team@vintek.io</a>
               </div>
               <div className="flex items-center gap-3">
                  <div className="w-2 h-2 bg-accent rounded-full" />
-                <p>+57 (300) 123-4567</p>
+                <a href="https://wa.me/573207491439" target="_blank" rel="noopener noreferrer" className="hover:text-accent transition-colors">+57 320 749 1439</a>
               </div>
             </div>
           </div>
